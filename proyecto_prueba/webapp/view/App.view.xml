@@ -1,0 +1,12 @@
+<mvc:View controllerName="com.example.fiori.proyectoprueba.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Shell id="_IDGenShell1">
+    <App id="_IDGenApp">
+    <pages>
+      <mvc:XMLView id="_IDGenXMLView" viewName="com.example.fiori.proyectoprueba.view.Overview"/>
+    </pages>
+  </App>
+</Shell>
+</mvc:View>

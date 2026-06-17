@@ -1,0 +1,16 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+  <Dialog
+    id="dialog"
+    title="Info" type="Message">
+      <content>
+        <Text id="_IDGenText2" text="Customer {customer>/CustomerName} of {customer>/City} is later saved via an OData service."/>
+      </content>
+      <beginButton>
+        <Button id="_IDGenButton2"
+          text="Ok"
+          press=".onCloseDialog"/>
+      </beginButton>
+  </Dialog>
+</core:FragmentDefinition>

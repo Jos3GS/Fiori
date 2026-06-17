@@ -1,0 +1,10 @@
+<mvc:View controllerName="com.example.fiori.proyectoprueba.controller.myView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+          <VBox id="_IDGenVBox" >
+                <Text id="_IDGenText" text="Hello World"/>
+                <Button id="_IDGenButton" text="Say Hello" press=".onSayHello"></Button>
+          </VBox>
+    </Page>
+</mvc:View>
